@@ -66,7 +66,7 @@ export const projects: Project[] = [
     stack: 'Python, SQLite, Claude Code, Codex',
     blurb:
       'An open-source personal agent that runs on your own machine. It reads mail, calendar, messages, location and health into one ledger. Anything another person would see waits for a tap on your phone.',
-    links: [{ label: 'Source', href: 'https://github.com/benmross/herald' }],
+    links: [{ label: 'Website', href: 'https://herald.benmross.com' }, { label: 'Source', href: 'https://github.com/benmross/herald' }],
     accent: '#5b8cff',
     tint: '#080a12',
   },
